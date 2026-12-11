@@ -1,0 +1,9 @@
+# Third-party notices · 第三方來源與權利
+
+- **CWRU data.** The recording manifest carries official URLs and hashes. Obtain the MAT recordings from CWRU. Redistribution terms for the data and derived vibration arrays remain to be confirmed. **CWRU 資料。** 清冊僅列官方網址與雜湊。原始 MAT 由官方取得，資料及振動陣列的再散布權仍待確認。 [Case Western Reserve University](https://engineering.case.edu/bearingdatacenter/download-data-file)
+- **Software dependencies.** The [recorded environment](environment/README.md) lists versions. Obtain packages from their official distribution channels and follow each package's license. **外部套件。** 環境清單記錄使用版本，各套件由原發行來源取得並依各自授權使用。
+- **Literature and visuals.** SKF, CWRU and literature sources provide engineering context. The research documents contain project-produced diagrams, selected waveform and spectrum plots, PCA plots and other analyses. Original sources and citations are retained. This release does not imply that CWRU has granted a separate license. **文獻與圖件。** SKF、CWRU 及引用文獻提供工程背景。文件收錄本研究自行繪製的示意圖、有限視窗波形與頻譜、PCA 及其他研究分析，並保留來源與引用。本專題發布文件不代表已取得 CWRU 另行授權。 [SKF](https://www.skf.com/uk/footer/site-ownership) · [Noto CJK](https://github.com/notofonts/noto-cjk) · [Microsoft font FAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
+- **Project software.** The [MIT License](LICENSE) covers only author-owned code expressly listed in [License scope](LICENSE_SCOPE.md). Reports, slide assets, datasets and derived arrays, external assets, weights and predictions are outside the grant. **專題程式。** MIT 僅適用於授權範圍逐檔列出的作者自有程式，報告、簡報素材、原始及衍生資料、第三方素材、模型權重與保存預測均另行處理。
+
+
+The files in the [MIT software manifest](MIT_SOFTWARE_MANIFEST.csv) carry the project notice **Copyright (c) 2026 ZHANG ZU-HAO**. The research figures and documents are outside the software grant. The repository excludes the complete original and derived datasets, raw waveform tables, per-window PCA coordinates, weights, and per-window predictions. [Research documents](docs/STUDY_DOCUMENTS.md)

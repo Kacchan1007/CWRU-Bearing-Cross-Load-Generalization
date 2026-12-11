@@ -1,0 +1,18 @@
+path,sha256,license,copyright
+src/canonical/build_cwru_all_loads.py,bb6a725c4537354e8a3f7a1a39becb883abc893ffd564ef8f1dcefdf91c47003,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/analyze_failure_signal_characteristics.py,a176fe2e8c045828f4efc5612fdb29a001b793fba2b22e94dfb1134ef2dd070c,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/analyze_final_confusion_and_error_shifts.py,1de879bc93de72eece3c77ea085900082dbb6f35b737daecb862817a8ca48c81,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/analyze_final_confusion_matrix.py,bd503a472567123f2899131710d998d3e8b16ad594789cf33bf676b22a606759,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/analyze_model_feature_spaces.py,46f3800c4df1dd9c36c43fa04a5e1b2a3ba105c0ee3c04fe227475799ed1626c,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/analyze_systematic_failure_patterns.py,fd552f722513ebd12bbf1a40f126732d09f7bd5dbe61b3a38dd126cee510ef7b,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/audit_final_experiment.py,8646874935561f235bc78e5d10d981069e8b7467c8269185e4da7ecbf7b622f8,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/controlled_branch_intervention.py,a0c948a7e82e591c7caf3d2d4a5d10a4096421da289a578e686c11139358599e,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/evaluate_validation_fusion_strategies.py,ef0fe4565ef9fbe5ab1d73b6479bb70e76230af0d5dadff4573d47ae0648582f,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/inference_reproduction_and_sensitivity.py,98307bd9f82af3f390318b2e79195c2df48b899d5980cbce54130a7b9c30f530,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/run_final_ablation.py,8d7842b69551439ae809c0b7801eeb9e4629230708d8cef671b8061ae9aaa386,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/train_inner_lolo_models.py,1da5718a38f07d37443b8cccc209fa7f27f8ce179d81c8673f44395d34c9b189,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/canonical/final_protocol/verify_recording_provenance.py,52416beb27f912188fbee0df4fde22667692e1e6ae7d810d03684097ee178c62,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/phase5/common.py,5519db3dcfbcb38f8180e8d0734ef979330d72d861b4f09ba8d5cccd89732496,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/phase5/models.py,1b4447d792045c3a11da5d99136fc414f8cedb3066b43ed1be02a4f1b27435a7,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/phase5/phase5_eval.py,a435d900a6d3c4187de8bda9f19ce78fc814c5613fed2c194d57410a2f145010,MIT,Copyright (c) 2026 ZHANG ZU-HAO
+src/phase5/train.py,1ba19f86e8ba53f20608d96dcdee3fdcbee4bd3038d8718571c1fdf5a0bfeb30,MIT,Copyright (c) 2026 ZHANG ZU-HAO

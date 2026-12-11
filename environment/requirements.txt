@@ -1,0 +1,11 @@
+# Observed WSL research packages. See environment/README.md and docs/reproduction/README.md for recorded runtime and verification scope.
+numpy==2.5.4
+tensorflow==2.21.0
+keras==3.15.1
+scipy==1.18.1
+pandas==3.1.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+h5py==3.14.0
+threadpoolctl==3.8.0
+requests==2.34.2
