@@ -21,7 +21,7 @@ AI人工智慧導論 · 個人專題研究 · 2026年12月
 
 ### 研究報告與簡報
 
-[中文報告（43 頁）](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [英文報告（44 頁）](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [中文簡報（85 頁）](docs/slides/CWRU_Final_Presentation_ZH.pdf)
+[中文報告（43 頁）](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [英文報告（44 頁）](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [中文簡報（85 頁）](docs/slides/CWRU_Final_Presentation_ZH.pdf) · [英文簡報（95 頁）](docs/slides/CWRU_Final_Presentation_EN.pdf)
 
 > **閱讀建議：** 建議下載 PDF 並使用完整的 PDF 閱讀器開啟，以使用章節跳轉、返回目錄、書籤及全文搜尋功能。GitHub 內建預覽可能不支援部分互動功能。
 
@@ -129,7 +129,7 @@ Macro-F1 差值為第二個模型或組別減第一個，單位為百分點。�
 
 ## 研究文件
 
-[中文報告（43 頁）](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [英文報告（44 頁）](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [可搜尋中文簡報（85 頁）](docs/slides/CWRU_Final_Presentation_ZH.pdf)
+[中文報告（43 頁）](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [英文報告（44 頁）](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [可搜尋中文簡報（85 頁）](docs/slides/CWRU_Final_Presentation_ZH.pdf) · [英文簡報（95 頁）](docs/slides/CWRU_Final_Presentation_EN.pdf)
 
 另見[研究文件索引](docs/STUDY_DOCUMENTS.md)。
 

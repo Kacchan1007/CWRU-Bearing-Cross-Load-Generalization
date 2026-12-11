@@ -19,9 +19,9 @@ This study uses the CWRU bearing dataset to investigate how time-domain and freq
 - **96.03% Macro-F1** for A_RF, the best of the five new architectures on the balanced, non-overlapping test subset, averaged equally across loads.
 - **62.65% fewer theoretical MACs** for B102_FF than A_RF, with a reduction of 2.19 percentage points in Macro-F1.
 
-### Reports and presentation
+### Reports and presentations
 
-[Traditional Chinese report (43 pages)](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [English report (44 pages)](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [Chinese presentation (85 slides)](docs/slides/CWRU_Final_Presentation_ZH.pdf)
+[Traditional Chinese report (43 pages)](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [English report (44 pages)](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [Chinese presentation (85 slides)](docs/slides/CWRU_Final_Presentation_ZH.pdf) · [English presentation (95 slides)](docs/slides/CWRU_Final_Presentation_EN.pdf)
 
 > **Reading recommendation:** Download the PDFs and open them in a dedicated PDF viewer to use chapter navigation, return-to-contents links, bookmarks and text search. GitHub's built-in preview may not support all interactive features.
 
@@ -129,7 +129,7 @@ In the separate Nested LOLO study, fixed equal averaging of FFT-only DC and Raw+
 
 ## Research Documents
 
-[Traditional Chinese report (43 pages)](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [English report (44 pages)](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [Searchable Chinese slides (85 slides)](docs/slides/CWRU_Final_Presentation_ZH.pdf)
+[Traditional Chinese report (43 pages)](docs/reports/CWRU_Final_Research_Report_ZH.pdf) · [English report (44 pages)](docs/reports/CWRU_Final_Research_Report_EN.pdf) · [Searchable Chinese slides (85 slides)](docs/slides/CWRU_Final_Presentation_ZH.pdf) · [English presentation (95 slides)](docs/slides/CWRU_Final_Presentation_EN.pdf)
 
 See also the [document index](docs/STUDY_DOCUMENTS.md).
 
