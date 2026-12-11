@@ -20,6 +20,8 @@ Rolling-element bearing faults can produce local impacts in acceleration signals
 
 The reports and slides document the same study and retain the source citations. The slide PDF supports text search and chapter navigation.
 
+> **Reading recommendation:** For the best reading experience, download the PDF files and open them in a dedicated PDF viewer to access interactive navigation, bookmarks, and full-text search. GitHub's built-in preview may not support all interactive features.
+
 [Formal aggregate tables](results/README.md) · [Study protocol](protocol/README.md)
 
 ## Research Questions
